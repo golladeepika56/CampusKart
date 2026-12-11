@@ -3,7 +3,7 @@
 A hyperlocal secondhand marketplace for college students — buy and sell within your own campus, with campus-email verification, real-time chat, escrow-style payments, and ratings.
 
 ## Stack
-- **Backend**: Node.js, Express, MongoDB (Mongoose), Socket.io, JWT auth, Razorpay, local image storage, Nodemailer
+- **Backend**: Node.js, Express, MongoDB (Mongoose), Socket.io, JWT auth, local image storage, Nodemailer
 - **Frontend**: React (Vite), Tailwind CSS, Zustand, React Router, Socket.io-client
 
 ## Project structure
